@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Agent Horizon",
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "timezone": "Asia/Tokyo",
     "method": "Every number is read from the linked page on the date shown. Official or maintainer-run leaderboards first; aggregator snapshots only where the board itself could not be read, and labelled as such. Vendor self-reports are tagged 'vendor'. Scores from different boards, versions or harnesses are never compared directly.",
     "labels": {
@@ -91,10 +91,10 @@
   },
   "news": [
     {"date": "2026-11-27", "title": "CNBC: AI shopping agents hit retailer blocks; Amazon, eBay, United and Kohl's limit them, and a Visa study saw ~43% of test runs fail", "source_name": "CNBC", "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"},
-    {"date": "2026-11-25", "title": "Cloudflare launches Search for Agents (beta): one toggle gives a site an agent-readable /.well-known/search endpoint", "source_name": "ToolSift", "url": "https://toolsift.ai/agent-news/2026-11-27/"},
-    {"date": "2026-11-25", "title": "Anthropic extends MCP with server-provided Skills (beta), long-running Tasks and Elicitation", "source_name": "Real Python", "url": "https://realpython.com/ai-news-weekly-2026-11-27/"},
-    {"date": "2026-11-24", "title": "Switzerland confirms its first AI-agent cyberattacks on critical infrastructure; 4 of 5 known attacks succeeded", "source_name": "ToolSift (citing NCSC, Reuters)", "url": "https://toolsift.ai/agent-news/2026-11-27/"},
-    {"date": "2026-11-24", "title": "Google sets usage tiers for Workspace MCP servers; agents must use MCP or the CLI from 1 Feb 2027", "source_name": "Real Python", "url": "https://realpython.com/ai-news-weekly-2026-11-27/"}
+    {"date": "2026-11-25", "title": "Cloudflare launches Search for Agents (beta): one toggle gives a site an agent-readable /.well-known/search endpoint", "source_name": "Geta.Team digest", "url": "https://blog.geta.team/ai-agent-digest-week-48-2026-anthropic-goes-public-at-1-5-trillion-google-puts-agents-behind-official-doors-and-cloudflare-builds-a-search-box-for-agents/"},
+    {"date": "2026-11-24", "title": "Google sets usage tiers for Workspace MCP servers; agents must use MCP or the CLI from 1 Feb 2027", "source_name": "Ted Factory", "url": "https://tedfactory.com/en/news/ai-news/20261128-ai-brief/"},
+    {"date": "2026-11-23", "title": "Anthropic launches Claude Ship: AI code review, auto-fix of PRs, and policy-based approvals (beta)", "source_name": "Ted Factory", "url": "https://tedfactory.com/en/news/ai-news/20261128-ai-brief/"},
+    {"date": "2026-11-23", "title": "Meta launches Muse personal AI agent in the UK with 15+ retail and travel connectors (vendor launch, via Futurum)", "source_name": "Futurum", "url": "https://futurumgroup.com/insights/metas-muse-enters-uk-the-consumer-agentic-ai-race-is-on"}
   ],
   "harness": {
     "title": "Same models, different harness (ShellBench)",
