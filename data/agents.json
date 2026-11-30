@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Agent Horizon",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "timezone": "Asia/Tokyo",
     "method": "Every number is read from the linked page on the date shown. Official or maintainer-run leaderboards first; aggregator snapshots only where the board itself could not be read, and labelled as such. Vendor self-reports are tagged 'vendor'. Scores from different boards, versions or harnesses are never compared directly.",
     "labels": {
@@ -90,11 +90,11 @@
     "hermes_cadence": {"from": "v0.15.0 (2026-05-28)", "to": "v0.23.4 (2026-11-23)", "stable_releases": 38, "source": "https://github.com/NousResearch/hermes-agent/releases"}
   },
   "news": [
+    {"date": "2026-11-30", "title": "AWS unveils Quick Docs, Sheets and Slides: AI-native office apps built for humans and agents to collaborate (vendor announcement)", "source_name": "Digest AI", "url": "https://digestai.news/week"},
+    {"date": "2026-11-30", "title": "Google plans to turn Search into a 'personal knowledge agent' by 2027, per an internal roadmap reported by Business Insider", "source_name": "Digest AI", "url": "https://digestai.news/week"},
     {"date": "2026-11-29", "title": "Perplexity launches Time Machine for its Search and Context APIs: agents see the web as it was on a past date (vendor-reported results)", "source_name": "The Daily Star", "url": "https://www.thedailystar.net/news/technology/news/perplexity-lets-ai-agents-search-the-web-it-was-the-past-4335826"},
     {"date": "2026-11-27", "title": "CNBC: AI shopping agents hit retailer blocks; Amazon, eBay, United and Kohl's limit them, and a Visa study saw ~43% of test runs fail", "source_name": "CNBC", "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"},
-    {"date": "2026-11-24", "title": "Google sets usage tiers for Workspace MCP servers; agents must use MCP or the CLI from 1 Feb 2027", "source_name": "Ted Factory", "url": "https://tedfactory.com/en/news/ai-news/20261128-ai-brief/"},
-    {"date": "2026-11-23", "title": "Anthropic launches Claude Ship: AI code review, auto-fix of PRs, and policy-based approvals (beta)", "source_name": "Ted Factory", "url": "https://tedfactory.com/en/news/ai-news/20261128-ai-brief/"},
-    {"date": "2026-11-27", "title": "Sierra raises $1.75bn Series F at a $30bn valuation, citing over $400m ARR for its customer-service agents", "source_name": "CX Network", "url": "https://www.cxnetwork.com/customer-insights/news/every-cx-start-up-funding-deal-you-need-to-know-november-27"}
+    {"date": "2026-11-24", "title": "Google sets usage tiers for Workspace MCP servers; agents must use MCP or the CLI from 1 Feb 2027", "source_name": "Ted Factory", "url": "https://tedfactory.com/en/news/ai-news/20261128-ai-brief/"}
   ],
   "harness": {
     "title": "Same models, different harness (ShellBench)",
