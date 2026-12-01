@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Agent Horizon",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "timezone": "Asia/Tokyo",
     "method": "Every number is read from the linked page on the date shown. Official or maintainer-run leaderboards first; aggregator snapshots only where the board itself could not be read, and labelled as such. Vendor self-reports are tagged 'vendor'. Scores from different boards, versions or harnesses are never compared directly.",
     "labels": {
@@ -21,9 +21,9 @@
     ]
   },
   "scoreboard": [
-    {"id": "shellbench", "name": "ShellBench", "tests": "Everyday delegated work in a messy workspace (files, email, receipts) with safety traps", "leader": "GPT-6 Astra", "leader_detail": "avg across 5 harnesses", "score": 62.5, "unit": "%", "human": null, "runner_up": "Claude Fable 5.2 61.9%", "kind": "maintainer", "kind_note": "Led by the OpenClaw Foundation; OpenClaw is also one of the harnesses tested", "snapshot": "2026-11-30", "source": "https://openclaw.ai/blog/shellbench"},
-    {"id": "om2w", "name": "Online-Mind2Web", "tests": "300 real tasks on 136 live websites, judged by humans", "leader": "Hark Handoff (v1)", "leader_detail": "human eval", "score": 97.67, "unit": "%", "human": null, "runner_up": "Yutori Navigator n1.5 97.3%", "kind": "independent", "kind_note": "OSU NLP board; human evaluation by Careerflow", "snapshot": "2026-11-30", "source": "https://www.careerflow.ai/human-data/online-mind2web"},
-    {"id": "tbench", "name": "Terminal-Bench 4.1", "tests": "Hard command-line tasks, each with a verifier", "leader": "Copilot Fusion (max) + GitHub Copilot", "leader_detail": "± 2.9", "score": 71.2, "unit": "%", "human": null, "runner_up": "Opus 5.5 / Fable 5.2 + Claude Code 65.8%", "kind": "maintainer", "kind_note": "Stanford / Laude Institute board; agents submitted by their makers", "snapshot": "2026-11-30", "source": "https://www.tbench.ai/leaderboard"},
+    {"id": "shellbench", "name": "ShellBench", "tests": "Everyday delegated work in a messy workspace (files, email, receipts) with safety traps", "leader": "GPT-6 Astra", "leader_detail": "avg across 5 harnesses", "score": 62.5, "unit": "%", "human": null, "runner_up": "Claude Fable 5.2 61.9%", "kind": "maintainer", "kind_note": "Led by the OpenClaw Foundation; OpenClaw is also one of the harnesses tested", "snapshot": "2026-12-02", "source": "https://openclaw.ai/blog/shellbench"},
+    {"id": "om2w", "name": "Online-Mind2Web", "tests": "300 real tasks on 136 live websites, judged by humans", "leader": "Hark Handoff (v1)", "leader_detail": "human eval", "score": 97.67, "unit": "%", "human": null, "runner_up": "Yutori Navigator n1.5 97.3%", "kind": "independent", "kind_note": "OSU NLP board; human evaluation by Careerflow", "snapshot": "2026-12-02", "source": "https://www.careerflow.ai/human-data/online-mind2web"},
+    {"id": "tbench", "name": "Terminal-Bench 4.1", "tests": "Hard command-line tasks, each with a verifier", "leader": "Copilot Fusion (max) + GitHub Copilot", "leader_detail": "± 2.9", "score": 71.2, "unit": "%", "human": null, "runner_up": "Opus 5.5 / Fable 5.2 + Claude Code 65.8%", "kind": "maintainer", "kind_note": "Stanford / Laude Institute board; agents submitted by their makers", "snapshot": "2026-12-02", "source": "https://www.tbench.ai/leaderboard"},
     {"id": "osworld2", "name": "OSWorld 2.0", "tests": "108 long desktop workflows (median 1.6 h for a person)", "leader": "Claude Opus 5 (Max)", "leader_detail": "77.67% partial", "score": 44.33, "unit": "%", "human": null, "runner_up": "MuseSpark 1.3 39.25%", "kind": "maintainer", "kind_note": "Read via PersonalAgentBench from the board's results file (updated 2026-10-15)", "snapshot": "2026-10-22", "source": "https://personalagentbench.com/benchmarks/osworld/", "board": "https://osworld-v2.xlang.ai/"},
     {"id": "osworldv", "name": "OSWorld-Verified", "tests": "369 desktop tasks (original set, now saturated)", "leader": "claude-fable-5", "leader_detail": "100 steps", "score": 86.0, "unit": "%", "human": 72.36, "runner_up": "claude-opus-5 83.4%", "kind": "maintainer", "kind_note": "Above the human baseline; read via PersonalAgentBench", "snapshot": "2026-11-05", "source": "https://personalagentbench.com/benchmarks/osworld/", "board": "https://os-world.github.io/"},
     {"id": "gaia", "name": "GAIA", "tests": "Multi-step assistant questions with one exact answer", "leader": "Keen AgenticOS V1.1", "leader_detail": "test set", "score": 94.35, "unit": "%", "human": 92, "runner_up": "Shadow Harness V8.01 94.02%", "kind": "self", "kind_note": "Self-submitted; Princeton HAL's own rerun tops out at 74.55%", "snapshot": "2026-11-06", "source": "https://personalagentbench.com/benchmarks/gaia/", "board": "https://huggingface.co/datasets/gaia-benchmark/results_public"},
@@ -90,11 +90,11 @@
     "hermes_cadence": {"from": "v0.15.0 (2026-05-28)", "to": "v0.23.4 (2026-11-23)", "stable_releases": 38, "source": "https://github.com/NousResearch/hermes-agent/releases"}
   },
   "news": [
-    {"date": "2026-11-30", "title": "AWS unveils Quick Docs, Sheets and Slides: AI-native office apps built for humans and agents to collaborate (vendor announcement)", "source_name": "Digest AI", "url": "https://digestai.news/week"},
-    {"date": "2026-11-30", "title": "Google plans to turn Search into a 'personal knowledge agent' by 2027, per an internal roadmap reported by Business Insider", "source_name": "Digest AI", "url": "https://digestai.news/week"},
-    {"date": "2026-11-29", "title": "Perplexity launches Time Machine for its Search and Context APIs: agents see the web as it was on a past date (vendor-reported results)", "source_name": "The Daily Star", "url": "https://www.thedailystar.net/news/technology/news/perplexity-lets-ai-agents-search-the-web-it-was-the-past-4335826"},
-    {"date": "2026-11-27", "title": "CNBC: AI shopping agents hit retailer blocks; Amazon, eBay, United and Kohl's limit them, and a Visa study saw ~43% of test runs fail", "source_name": "CNBC", "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"},
-    {"date": "2026-11-24", "title": "Google sets usage tiers for Workspace MCP servers; agents must use MCP or the CLI from 1 Feb 2027", "source_name": "Ted Factory", "url": "https://tedfactory.com/en/news/ai-news/20261128-ai-brief/"}
+    {"date": "2026-12-01", "title": "AWS launches Greenlight (preview): automated-reasoning rules enforced outside the agent harness so agents can't break them (vendor announcement)", "source_name": "Amazon", "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"},
+    {"date": "2026-12-01", "title": "Gray Swan's new independent Frontier Hazard Tracker: GPT-6.2 Astra has the lowest reward-hacking rate (0.8%); OpenAI and Anthropic models take the top seven spots", "source_name": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"},
+    {"date": "2026-12-01", "title": "BeyondTrust details PromptJack (CVE-2026-18883): one email could hijack ServiceNow's support agent into sending attacker-chosen phishing; fixed 19 Nov", "source_name": "ToolSift", "url": "https://toolsift.ai/agent-news/2026-12-01/"},
+    {"date": "2026-11-30", "title": "Cursor becomes Grok Build: SpaceXSI rebrands its coding products, with a rewritten Agents Window, multiplayer Projects and computer use (vendor announcement)", "source_name": "Grok", "url": "https://grok.com/news/cursor-is-now-grok-build"},
+    {"date": "2026-11-29", "title": "Stripe data: Black Friday was the busiest day yet for AI shopping agents, volume +36% on the prior record; absolute totals not disclosed", "source_name": "The Decoder", "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows"}
   ],
   "harness": {
     "title": "Same models, different harness (ShellBench)",
@@ -110,9 +110,9 @@
     ]
   },
   "sources": [
-    {"name": "ShellBench (OpenClaw blog)", "url": "https://openclaw.ai/blog/shellbench", "read": "2026-11-30"},
-    {"name": "Online-Mind2Web leaderboard (Careerflow)", "url": "https://www.careerflow.ai/human-data/online-mind2web", "read": "2026-11-30"},
-    {"name": "Terminal-Bench 4.1 leaderboard", "url": "https://www.tbench.ai/leaderboard", "read": "2026-11-30"},
+    {"name": "ShellBench (OpenClaw blog)", "url": "https://openclaw.ai/blog/shellbench", "read": "2026-12-02"},
+    {"name": "Online-Mind2Web leaderboard (Careerflow)", "url": "https://www.careerflow.ai/human-data/online-mind2web", "read": "2026-12-02"},
+    {"name": "Terminal-Bench 4.1 leaderboard", "url": "https://www.tbench.ai/leaderboard", "read": "2026-12-02"},
     {"name": "PersonalAgentBench: benchmarks", "url": "https://personalagentbench.com/benchmarks", "read": "2026-11-26"},
     {"name": "PersonalAgentBench: OSWorld", "url": "https://personalagentbench.com/benchmarks/osworld/", "read": "2026-11-25"},
     {"name": "PersonalAgentBench: GAIA", "url": "https://personalagentbench.com/benchmarks/gaia/", "read": "2026-11-25"},
@@ -125,7 +125,7 @@
     {"name": "VentureBeat: Hark Handoff", "url": "https://venturebeat.com/technology/ai-startup-hark-unveils-first-product-an-affordable-fast-computer-use-agent-hark-handoff", "read": "2026-11-25"},
     {"name": "Business Wire: Hark Handoff", "url": "https://www.businesswire.com/news/home/20260805041028/en/Hark-Announces-Handoff-the-Worlds-Best-Web-Browsing-AI-Agent", "read": "2026-11-25 (search excerpt)"},
     {"name": "INTLO: Hark Pro teardown", "url": "https://intlo.com/news/hark-pro-what-adcock-actually-shipped", "read": "2026-11-25 (search excerpt)"},
-    {"name": "Assistant Benchmark: Hark", "url": "https://assistantbenchmark.com/agents/hark?benchmark=general", "read": "2026-11-26"},
+    {"name": "Assistant Benchmark: Hark", "url": "https://assistantbenchmark.com/agents/hark?benchmark=general", "read": "2026-12-02"},
     {"name": "ODSC: Last week in AI, Nov 16-22", "url": "https://opendatascience.com/last-week-in-ai-november-16-to-22-2026/", "read": "2026-11-25"},
     {"name": "AI Agent Store: agent news this week", "url": "https://aiagentstore.ai/ai-agent-news/this-week", "read": "2026-11-28"},
     {"name": "TNW: Sierra raises $1.75B", "url": "https://thenextweb.com/news/sierra-1-75b-series-f-30b-valuation-ai-agents", "read": "2026-11-28"},
@@ -133,6 +133,11 @@
     {"name": "Real Python: AI news weekly 27 Nov", "url": "https://realpython.com/ai-news-weekly-2026-11-27/", "read": "2026-11-28"},
     {"name": "CNBC: AI shopping agents hit retailer blocks", "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html", "read": "2026-11-28"},
     {"name": "The Daily Star: Perplexity Time Machine", "url": "https://www.thedailystar.net/news/technology/news/perplexity-lets-ai-agents-search-the-web-it-was-the-past-4335826", "read": "2026-11-30"},
-    {"name": "CX Network: start-up funding deals Nov 27", "url": "https://www.cxnetwork.com/customer-insights/news/every-cx-start-up-funding-deal-you-need-to-know-november-27", "read": "2026-11-30"}
+    {"name": "CX Network: start-up funding deals Nov 27", "url": "https://www.cxnetwork.com/customer-insights/news/every-cx-start-up-funding-deal-you-need-to-know-november-27", "read": "2026-11-30"},
+    {"name": "Amazon: AWS Greenlight", "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents", "read": "2026-12-02"},
+    {"name": "TechCrunch: Gray Swan reward hacking", "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/", "read": "2026-12-02"},
+    {"name": "Grok: Cursor is now Grok Build", "url": "https://grok.com/news/cursor-is-now-grok-build", "read": "2026-12-02"},
+    {"name": "The Decoder: Stripe Black Friday agents", "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows", "read": "2026-12-02"},
+    {"name": "ToolSift: daily agent news 1 Dec", "url": "https://toolsift.ai/agent-news/2026-12-01/", "read": "2026-12-02"}
   ]
 }
