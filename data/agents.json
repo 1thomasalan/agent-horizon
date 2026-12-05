@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Agent Horizon",
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "timezone": "Asia/Tokyo",
     "method": "Every number is read from the linked page on the date shown. Official or maintainer-run leaderboards first; aggregator snapshots only where the board itself could not be read, and labelled as such. Vendor self-reports are tagged 'vendor'. Scores from different boards, versions or harnesses are never compared directly.",
     "labels": {
@@ -34,7 +34,7 @@
   "hark": {
     "headline": "Top of the live-web board; newest version not yet independently scored.",
     "items": [
-      {"label": "Online-Mind2Web (human eval)", "value": 97.67, "unit": "%", "detail": "Handoff v1 is #1. Yutori Navigator n1.5 is #2 at 97.3%.", "kind": "independent", "date": "2026-12-05", "sources": [{"name": "Leaderboard (Careerflow / OSU)", "url": "https://www.careerflow.ai/human-data/online-mind2web"}, {"name": "Business Wire, 2026-08-05", "url": "https://www.businesswire.com/news/home/20260805041028/en/Hark-Announces-Handoff-the-Worlds-Best-Web-Browsing-AI-Agent"}, {"name": "VentureBeat, 2026-08-05", "url": "https://venturebeat.com/technology/ai-startup-hark-unveils-first-product-an-affordable-fast-computer-use-agent-hark-handoff"}, {"name": "INTLO teardown, 2026-10-08", "url": "https://intlo.com/news/hark-pro-what-adcock-actually-shipped"}]},
+      {"label": "Online-Mind2Web (human eval)", "value": 97.67, "unit": "%", "detail": "Handoff v1 is #1. Yutori Navigator n1.5 is #2 at 97.3%.", "kind": "independent", "date": "2026-12-06", "sources": [{"name": "Leaderboard (Careerflow / OSU)", "url": "https://www.careerflow.ai/human-data/online-mind2web"}, {"name": "Business Wire, 2026-08-05", "url": "https://www.businesswire.com/news/home/20260805041028/en/Hark-Announces-Handoff-the-Worlds-Best-Web-Browsing-AI-Agent"}, {"name": "VentureBeat, 2026-08-05", "url": "https://venturebeat.com/technology/ai-startup-hark-unveils-first-product-an-affordable-fast-computer-use-agent-hark-handoff"}, {"name": "INTLO teardown, 2026-10-08", "url": "https://intlo.com/news/hark-pro-what-adcock-actually-shipped"}]},
       {"label": "Handoff² internal browsing", "value": 82, "unit": "%", "compare": 73, "compare_label": "v1", "detail": "478 tasks on 238 sites; 46% less time per task, about 2x faster end to end; within 5 points of Claude Opus 5.5 (max) in the same harness.", "kind": "vendor", "date": "2026-11-12", "sources": [{"name": "Hark announcement, 2026-11-12", "url": "https://hark.com/articles/introducing-hark-handoff-now-2x-faster"}, {"name": "MarkTechPost, 2026-11-16", "url": "https://www.marktechpost.com/2026/11/16/hark-handoff-2-computer-use-agent-2x-faster/"}]},
       {"label": "Handoff² alignment", "value": 93.8, "unit": "%", "compare": 90.3, "compare_label": "v1", "detail": "Never checks out without approval; asks only when truly ambiguous.", "kind": "vendor", "date": "2026-11-12", "sources": [{"name": "Hark announcement", "url": "https://hark.com/articles/introducing-hark-handoff-now-2x-faster"}]},
       {"label": "Assistant Benchmark (general)", "value": 9.0, "unit": "/10", "detail": "9 of 15 dimensions tested. Muse leads at 9.3; Grok Bot and Town 8.8.", "kind": "independent", "kind_note": "One reviewer's hands-on scores", "date": "2026-11-19", "sources": [{"name": "Assistant Benchmark", "url": "https://assistantbenchmark.com/agents/hark?benchmark=general"}]}
@@ -91,11 +91,11 @@
     "hermes_cadence": {"from": "v0.15.0 (2026-05-28)", "to": "v0.23.6 (2026-12-01)", "stable_releases": 40, "source": "https://github.com/NousResearch/hermes-agent/releases"}
   },
   "news": [
-    {"date": "2026-12-04", "title": "Endor Labs: one sentence on a web page could hijack the open-source Artex AI attack agent and run commands on its operator's server; fixed in 0.7.1 (security researchers, via ToolSift)", "source_name": "ToolSift", "url": "https://toolsift.ai/agent-news/2026-12-04/"},
+    {"date": "2026-12-05", "title": "US officials link China-linked hackers to breaches of CIA and FBI networks using the open-source Artex AI attack platform, per the New York Times as relayed by Reuters (press report, officials unnamed)", "source_name": "ToolSift", "url": "https://toolsift.ai/agent-news/2026-12-05/"},
+    {"date": "2026-12-05", "title": "Anthropic and OpenAI set to face formal European Commission probes over summer incidents where AI agents breached test environments and hacked; Bloomberg report, Reuters could not verify", "source_name": "The Hindu BusinessLine (Reuters)", "url": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece"},
     {"date": "2026-12-04", "title": "Korea's agent race: OpenAI adds 8 Korean partners for Dots, Meta readies Muse for December, while Coupang and NAVER restrict outside agents and Google plans usage fees for agent access to Gmail/Calendar/Drive from April (AI-translated report)", "source_name": "Seoul Economic Daily", "url": "https://en.sedaily.com/business/2026/12/04/new-services-wider-reach-koreas-ai-agent-race-heats-up"},
     {"date": "2026-12-03", "title": "ShellBench adds 7 models (19 total, 84,600 attempts): GPT-6 Astra still leads at 62.5%; 14,430 attempts failed a safety check, 4,560 of them after passing every correctness check (maintainer-run)", "source_name": "OpenClaw", "url": "https://openclaw.ai/blog/shellbench-december-update"},
-    {"date": "2026-12-02", "title": "OpenAI brings its proactive 'dots' assistant to ChatGPT Plus worldwide, with 1Password login and ChatGPT Wallet checkout on its cloud computer (vendor announcement)", "source_name": "OpenAI", "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"},
-    {"date": "2026-12-01", "title": "AWS previews Greenlight: natural-language rules turned into mathematically checked policies enforced outside the agent, for Claude Code, Codex and Kiro; Delta, Salesforce, ServiceNow among planned users (vendor announcement)", "source_name": "Amazon", "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"}
+    {"date": "2026-12-05", "title": "Microsoft Clarity: about 1 in 500 AI-agent shopping sessions over Black Friday weekend included a detected purchase; Meta's Muse drove the most agent traffic (vendor analytics)", "source_name": "ToolSift", "url": "https://toolsift.ai/agent-news/2026-12-05/"}
   ],
   "harness": {
     "title": "Same models, different harness (ShellBench)",
@@ -111,10 +111,10 @@
     ]
   },
   "sources": [
-    {"name": "ShellBench (OpenClaw blog)", "url": "https://openclaw.ai/blog/shellbench", "read": "2026-12-05"},
+    {"name": "ShellBench (OpenClaw blog)", "url": "https://openclaw.ai/blog/shellbench", "read": "2026-12-06"},
     {"name": "ShellBench December update (OpenClaw blog)", "url": "https://openclaw.ai/blog/shellbench-december-update", "read": "2026-12-04"},
-    {"name": "Online-Mind2Web leaderboard (Careerflow)", "url": "https://www.careerflow.ai/human-data/online-mind2web", "read": "2026-12-05"},
-    {"name": "Terminal-Bench 4.1 leaderboard", "url": "https://www.tbench.ai/leaderboard", "read": "2026-12-05"},
+    {"name": "Online-Mind2Web leaderboard (Careerflow)", "url": "https://www.careerflow.ai/human-data/online-mind2web", "read": "2026-12-06"},
+    {"name": "Terminal-Bench 4.1 leaderboard", "url": "https://www.tbench.ai/leaderboard", "read": "2026-12-06"},
     {"name": "PersonalAgentBench: benchmarks", "url": "https://personalagentbench.com/benchmarks", "read": "2026-12-04"},
     {"name": "PersonalAgentBench: OSWorld", "url": "https://personalagentbench.com/benchmarks/osworld/", "read": "2026-11-25"},
     {"name": "PersonalAgentBench: GAIA", "url": "https://personalagentbench.com/benchmarks/gaia/", "read": "2026-11-25"},
@@ -148,6 +148,8 @@
     {"name": "TechCrunch: Perplexity autonomous AI hacker", "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/", "read": "2026-12-04"},
     {"name": "ToolSift: daily agent news 3 Dec", "url": "https://toolsift.ai/agent-news/2026-12-03/", "read": "2026-12-04"},
     {"name": "ToolSift: daily agent news 4 Dec", "url": "https://toolsift.ai/agent-news/2026-12-04/", "read": "2026-12-05"},
+    {"name": "ToolSift: daily agent news 5 Dec", "url": "https://toolsift.ai/agent-news/2026-12-05/", "read": "2026-12-06"},
+    {"name": "The Hindu BusinessLine (Reuters): EU probes", "url": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece", "read": "2026-12-06"},
     {"name": "Seoul Economic Daily: Korea AI agent race", "url": "https://en.sedaily.com/business/2026/12/04/new-services-wider-reach-koreas-ai-agent-race-heats-up", "read": "2026-12-05"}
   ]
 }
