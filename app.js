@@ -254,5 +254,9 @@
   fetch('data/agents.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(render).catch(function (e) {
     $('#now').innerHTML = '<h1>Could not load data/agents.json</h1><p style="color:var(--mut)">' + esc(e.message) + '</p>';
   });
-  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    var hadSW = !!navigator.serviceWorker.controller, reloaded = false;
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (r) { r.update(); });
+    navigator.serviceWorker.addEventListener('controllerchange', function () { if (hadSW && !reloaded) { reloaded = true; location.reload(); } });
+  }
 })();

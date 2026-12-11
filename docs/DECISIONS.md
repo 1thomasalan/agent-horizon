@@ -2,6 +2,11 @@
 
 Newest first. One entry per real decision: what, why, and what we gave up.
 
+## 2026-12-11 Service worker goes network-first
+- What: every request tries the network first and falls back to the cache offline; install bypasses the HTTP cache; the page reloads once when a new worker takes over.
+- Why: the help-tips release didn't appear on Alan's iPhone because the old stale-while-revalidate worker kept serving the cached app.
+- Gave up: a slightly faster repeat load from cache.
+
 ## 2026-12-11 Plain-English help tips on every section
 - What: a small "?" beside each section heading (and the METR chart) opens a short "What it is / Why it matters" note. Copy lives in app.js (HELP), not the data file.
 - Why: Alan asked for brief plain-English explanations so any reader can follow the dashboard.
