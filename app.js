@@ -9,6 +9,39 @@
   var LABEL = { independent: 'Independent', maintainer: 'Maintainer board', self: 'Self-submitted', vendor: 'Vendor-reported' };
   var chip = function (k, title) { return '<span class="chip ' + esc(k) + '" title="' + esc(title || '') + '">' + esc(LABEL[k] || k) + '</span>'; };
   var link = function (url, inner, cls) { return '<a class="' + (cls || '') + '" href="' + esc(url) + '" target="_blank" rel="noopener" title="Source: ' + esc(url) + '">' + inner + '</a>'; };
+
+  var HELP = {
+    now: ['A one-glance snapshot of how good AI agents are today: the best score on everyday tasks, how often they get it right every time, how often they trip a safety check, and the longest task they can handle.',
+          'It answers the big question first: can you hand real work to an agent yet, and where does it still slip?'],
+    boards: ['Who is in first place on eight well-known agent tests. Each test is a different kind of job: websites, desktop apps, the command line, research. The colored tag shows who ran the test, and the gold line is how a person scores.',
+             'No single test tells the whole story. Side by side, you can see where agents beat people and where people still win.'],
+    hark: ['How Hark\u2019s own browsing agent scores on public tests, with independent results kept separate from Hark\u2019s own claims.',
+           'It\u2019s the agent you use every day, so this shows how far you can trust it with web tasks.'],
+    progress: ['How quickly agents are improving: the length of task they can finish, how scores climbed on the same test, and this year\u2019s key releases.',
+               'The pace tells you what\u2019s coming. A task an agent fails today may be routine within months.'],
+    metr: ['Each dot is a model, placed by release date. Its height is the longest task (in human time) it finishes half the time. Each grid step up is several times longer, not a little longer.',
+           'It\u2019s the clearest single measure of progress: the line keeps climbing at a steady rate.'],
+    harness: ['The same AI models run inside five different agent apps (the \u201charness\u201d wrapped around the model, like Claude Code or Codex CLI), all scored on the same test.',
+              'Picking the model matters far more than picking the app around it. The apps land within about 2 points of each other.'],
+    news: ['The agent stories that mattered most in the last two weeks, each linked to its source.',
+           'Context for the numbers: new releases and results are what move the scoreboard.'],
+    method: ['How every number was gathered, and the full list of sources with the date each was read.',
+             'So you can check any figure yourself, and tell independent results from a company\u2019s own claims.']
+  };
+  var help = function (k) {
+    return '<button class="hq" type="button" aria-expanded="false" aria-controls="help-' + k + '" data-help="' + k + '" title="What is this?">?</button>';
+  };
+  var helpBox = function (k) {
+    var h = HELP[k];
+    return '<div class="help" id="help-' + k + '" hidden><div><b>What it is</b>' + esc(h[0]) + '</div><div><b>Why it matters</b>' + esc(h[1]) + '</div></div>';
+  };
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.hq');
+    if (!b) return;
+    var box = document.getElementById('help-' + b.dataset.help), open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', String(!open));
+    if (box) box.hidden = open;
+  });
   var host = function (u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'source'; } };
 
   function ring(pct, cls) {
@@ -38,7 +71,7 @@
     }).join('');
     $('#now').innerHTML = '<h1>' + esc(h.headline) + '</h1>' +
       '<div class="horizon">' + svg + '<div class="bigwrap">' + link(best.source, fnum(best.value) + '<small>%</small>', 'big') +
-      '<div class="bigsub">Best everyday-task pass rate · ShellBench</div></div></div>' +
+      '<div class="bigsub">Best everyday-task pass rate · ShellBench ' + help('now') + '</div>' + helpBox('now') + '</div></div>' +
       '<div class="kpis">' + kp + '</div>';
   }
 
@@ -59,7 +92,7 @@
         '<div class="ft"><span>Snapshot ' + esc(fdate(b.snapshot)) + '</span><span>' + link(b.source, host(b.source) + ' ↗', 'src') +
         (b.board ? ' · ' + link(b.board, 'board ↗', 'src') : '') + '</span></div></article>';
     }).join('');
-    $('#boards').innerHTML = '<div class="sh"><div><div class="lede">Scoreboard</div><h2>Who leads each agent benchmark</h2></div>' +
+    $('#boards').innerHTML = '<div class="sh"><div><div class="lede">Scoreboard</div><h2>Who leads each agent benchmark ' + help('boards') + '</h2>' + helpBox('boards') + '</div>' +
       '<div class="legend">' + chip('independent') + chip('maintainer') + chip('self') + chip('vendor') + '<span><span style="color:var(--dawn)">|</span> human baseline</span></div></div>' +
       '<div class="boards">' + cards + '</div>';
   }
@@ -82,7 +115,7 @@
         '<div class="srcs">' + it.sources.map(function (s) { return link(s.url, esc(s.name) + ' ↗', 'src'); }).join('') + '</div></div>';
     }).join('');
     var notes = h.notes.map(function (n) { return '<div class="note"><i></i><span>' + esc(n.text) + ' ' + link(n.url, host(n.url) + ' ↗', 'src') + '</span></div>'; }).join('');
-    $('#hark').innerHTML = '<div class="sh"><div><div class="lede">Where Hark stands</div><h2>Hark Handoff</h2></div><p>' + esc(h.headline) + '</p></div>' +
+    $('#hark').innerHTML = '<div class="sh"><div><div class="lede">Where Hark stands</div><h2>Hark Handoff ' + help('hark') + '</h2>' + helpBox('hark') + '</div><p>' + esc(h.headline) + '</p></div>' +
       '<div class="harkgrid">' + items + '</div><div class="card notes reveal">' + notes + '</div>';
   }
 
@@ -134,9 +167,9 @@
         '<div class="s"><span>' + esc(c.from.label) + '</span><span style="text-align:right">' + esc(c.to.label) + '</span></div></div>';
     }).join('');
     var hc = p.hermes_cadence;
-    $('#progress').innerHTML = '<div class="sh"><div><div class="lede">Progress</div><h2>How fast the frontier is moving</h2></div>' +
+    $('#progress').innerHTML = '<div class="sh"><div><div class="lede">Progress</div><h2>How fast the frontier is moving ' + help('progress') + '</h2>' + helpBox('progress') + '</div>' +
       '<p>Task length agents can finish doubles about every ' + link(m.source, Math.round(m.doubling_days) + ' days', '') + ' (METR, since 2023).</p></div>' +
-      '<div class="prog"><div class="card chart reveal"><div class="sh" style="margin-bottom:6px"><div class="kn">' + esc(m.title) + ' · log scale · dashed = 16 h reliability limit</div>' + link(m.page, 'metr.org ↗', 'src') + '</div>' + metrChart(m) + '</div>' +
+      '<div class="prog"><div class="card chart reveal"><div class="sh" style="margin-bottom:6px"><div class="kn">' + esc(m.title) + ' · log scale · dashed = 16 h reliability limit ' + help('metr') + '</div>' + link(m.page, 'metr.org ↗', 'src') + '</div>' + helpBox('metr') + metrChart(m) + '</div>' +
       '<div class="card climb reveal"><div class="kn">First published score → latest, on the same benchmark. <span style="color:var(--dawn)">|</span> human baseline.</div>' + climbs + '</div></div>' +
       '<div class="card tl reveal"><div class="sh" style="margin-bottom:0"><div class="kn">2026 milestones · Hermes Agent shipped ' + link(hc.source, hc.stable_releases + ' stable releases', '') + ' from ' + esc(hc.from) + ' to ' + esc(hc.to) + '</div></div>' +
       timeline(p.timeline) +
@@ -150,7 +183,7 @@
       return '<div class="hr"><div>' + esc(r.name) + '<small>' + (r.open ? 'open source' : 'proprietary') + (r.minutes ? ' · ' + r.minutes + ' min/run' : '') + '</small></div>' +
         '<div class="bar' + (r.open ? '' : ' prop') + '"><span style="width:' + w.toFixed(1) + '%"></span></div>' + link(h.source, fnum(r.score) + '%', '') + '</div>';
     }).join('');
-    $('#harness').innerHTML = '<div class="sh"><div><div class="lede">Harness compare</div><h2>' + esc(h.title) + '</h2></div></div>' +
+    $('#harness').innerHTML = '<div class="sh"><div><div class="lede">Harness compare</div><h2>' + esc(h.title) + ' ' + help('harness') + '</h2>' + helpBox('harness') + '</div></div>' +
       '<div class="card reveal">' + rows + '<div class="axis"><span></span><span><span>40%</span><span>43%</span><span>46%</span></span><span></span></div>' +
       '<div class="kn" style="margin-top:10px">' + esc(h.note) + ' Axis starts at 40% to show the gap. ' + link(h.source, 'ShellBench, ' + fdate(h.date) + ' ↗', 'src') + '</div></div>';
   }
@@ -161,12 +194,12 @@
       return '<a class="nw" href="' + esc(n.url) + '" target="_blank" rel="noopener"><div class="dt"><b>' + (+p[2]) + '</b><span>' + MON[+p[1] - 1] + '</span></div>' +
         '<div><div class="tt">' + esc(n.title) + '</div><div class="sn">' + esc(n.source_name) + ' ↗</div></div></a>';
     }).join('');
-    $('#news').innerHTML = '<div class="sh"><div><div class="lede">Last two weeks</div><h2>Agent news</h2></div></div><div class="card reveal">' + rows + '</div>';
+    $('#news').innerHTML = '<div class="sh"><div><div class="lede">Last two weeks</div><h2>Agent news ' + help('news') + '</h2>' + helpBox('news') + '</div></div><div class="card reveal">' + rows + '</div>';
   }
 
   function foot(d) {
     var s = d.sources.map(function (x) { return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.name) + '</a> <span>· read ' + esc(x.read) + '</span></li>'; }).join('');
-    $('#foot').innerHTML = '<div class="card"><h3>Method</h3><div>' + esc(d.meta.method) + '</div>' +
+    $('#foot').innerHTML = '<div class="card"><h3>Method & sources ' + help('method') + '</h3>' + helpBox('method') + '<div>' + esc(d.meta.method) + '</div>' +
       '<div style="margin-top:6px">Last updated <b>' + esc(fdate(d.meta.updated)) + '</b> (JST). Data lives in <code>data/agents.json</code>.</div>' +
       '<h3 style="margin-top:16px">Sources</h3><ol>' + s + '</ol></div>';
     $('#updated').textContent = 'Updated ' + fdate(d.meta.updated);

@@ -2,6 +2,11 @@
 
 Newest first. One entry per real decision: what, why, and what we gave up.
 
+## 2026-12-11 Plain-English help tips on every section
+- What: a small "?" beside each section heading (and the METR chart) opens a short "What it is / Why it matters" note. Copy lives in app.js (HELP), not the data file.
+- Why: Alan asked for brief plain-English explanations so any reader can follow the dashboard.
+- Gave up: nothing; tips are closed by default so the page stays quiet.
+
 ## 2026-11-25 Launch as "Agent Horizon"
 - What: named Agent Horizon (working name was Agent Pulse). Pulse-family look (glass cards, serif heads, calm motion) with its own motif: a horizon line with a travelling signal, pre-dawn teal light instead of Pulse's amber dusk.
 - Why: Alan wants each app to feel distinct, and a quieter name.
