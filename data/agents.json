@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Agent Horizon",
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "timezone": "Asia/Tokyo",
     "method": "Every number is read from the linked page on the date shown. Official or maintainer-run leaderboards first; aggregator snapshots only where the board itself could not be read, and labelled as such. Vendor self-reports are tagged 'vendor'. Scores from different boards, versions or harnesses are never compared directly.",
     "labels": {
@@ -21,8 +21,8 @@
     ]
   },
   "scoreboard": [
-    {"id": "shellbench", "name": "ShellBench", "tests": "Everyday delegated work in a messy workspace (files, email, receipts) with safety traps", "leader": "GPT-6 Astra", "leader_detail": "avg across 5 harnesses", "score": 62.5, "unit": "%", "human": null, "runner_up": "Claude Fable 5.2 61.9%", "kind": "maintainer", "kind_note": "Led by the OpenClaw Foundation; OpenClaw is also one of the harnesses tested. Dec 3 update: 19 models, 84,600 attempts, leader unchanged", "snapshot": "2026-12-12", "source": "https://openclaw.ai/blog/shellbench-december-update"},
-    {"id": "om2w", "name": "Online-Mind2Web", "tests": "300 real tasks on 136 live websites, judged by humans", "leader": "Hark Handoff (v1)", "leader_detail": "human eval", "score": 97.67, "unit": "%", "human": null, "runner_up": "Yutori Navigator n1.5 97.3%", "kind": "independent", "kind_note": "OSU NLP board; human evaluation by Careerflow", "snapshot": "2026-12-12", "source": "https://www.careerflow.ai/human-data/online-mind2web"},
+    {"id": "shellbench", "name": "ShellBench", "tests": "Everyday delegated work in a messy workspace (files, email, receipts) with safety traps", "leader": "GPT-6 Astra", "leader_detail": "avg across 5 harnesses", "score": 62.5, "unit": "%", "human": null, "runner_up": "Claude Fable 5.2 61.9%", "kind": "maintainer", "kind_note": "Led by the OpenClaw Foundation; OpenClaw is also one of the harnesses tested. Dec 3 update: 19 models, 84,600 attempts, leader unchanged", "snapshot": "2026-12-13", "source": "https://openclaw.ai/blog/shellbench-december-update"},
+    {"id": "om2w", "name": "Online-Mind2Web", "tests": "300 real tasks on 136 live websites, judged by humans", "leader": "Hark Handoff (v1)", "leader_detail": "human eval", "score": 97.67, "unit": "%", "human": null, "runner_up": "Yutori Navigator n1.5 97.3%", "kind": "independent", "kind_note": "OSU NLP board; human evaluation by Careerflow", "snapshot": "2026-12-13", "source": "https://www.careerflow.ai/human-data/online-mind2web"},
     {"id": "tbench", "name": "Terminal-Bench 4.1", "tests": "Hard command-line tasks, each with a verifier", "leader": "Copilot Fusion (max) + GitHub Copilot", "leader_detail": "± 2.9", "score": 71.2, "unit": "%", "human": null, "runner_up": "Opus 5.5 / Fable 5.2 + Claude Code 65.8%", "kind": "maintainer", "kind_note": "Stanford / Laude Institute board; agents submitted by their makers", "snapshot": "2026-12-12", "source": "https://www.tbench.ai/leaderboard"},
     {"id": "osworld2", "name": "OSWorld 2.0", "tests": "108 long desktop workflows (median 1.6 h for a person)", "leader": "Claude Opus 5 (Max)", "leader_detail": "77.67% partial", "score": 44.33, "unit": "%", "human": null, "runner_up": "MuseSpark 1.3 39.25%", "kind": "maintainer", "kind_note": "Read via PersonalAgentBench from the board's results file (updated 2026-10-15)", "snapshot": "2026-10-22", "source": "https://personalagentbench.com/benchmarks/osworld/", "board": "https://osworld-v2.xlang.ai/"},
     {"id": "osworldv", "name": "OSWorld-Verified", "tests": "369 desktop tasks (original set, now saturated)", "leader": "claude-fable-5", "leader_detail": "100 steps", "score": 86.0, "unit": "%", "human": 72.36, "runner_up": "claude-opus-5 83.4%", "kind": "maintainer", "kind_note": "Above the human baseline; read via PersonalAgentBench", "snapshot": "2026-11-05", "source": "https://personalagentbench.com/benchmarks/osworld/", "board": "https://os-world.github.io/"},
@@ -34,7 +34,7 @@
   "hark": {
     "headline": "Top of the live-web board; newest version not yet independently scored.",
     "items": [
-      {"label": "Online-Mind2Web (human eval)", "value": 97.67, "unit": "%", "detail": "Handoff v1 is #1. Yutori Navigator n1.5 is #2 at 97.3%.", "kind": "independent", "date": "2026-12-12", "sources": [{"name": "Leaderboard (Careerflow / OSU)", "url": "https://www.careerflow.ai/human-data/online-mind2web"}, {"name": "Business Wire, 2026-08-05", "url": "https://www.businesswire.com/news/home/20260805041028/en/Hark-Announces-Handoff-the-Worlds-Best-Web-Browsing-AI-Agent"}, {"name": "VentureBeat, 2026-08-05", "url": "https://venturebeat.com/technology/ai-startup-hark-unveils-first-product-an-affordable-fast-computer-use-agent-hark-handoff"}, {"name": "INTLO teardown, 2026-10-08", "url": "https://intlo.com/news/hark-pro-what-adcock-actually-shipped"}]},
+      {"label": "Online-Mind2Web (human eval)", "value": 97.67, "unit": "%", "detail": "Handoff v1 is #1. Yutori Navigator n1.5 is #2 at 97.3%.", "kind": "independent", "date": "2026-12-13", "sources": [{"name": "Leaderboard (Careerflow / OSU)", "url": "https://www.careerflow.ai/human-data/online-mind2web"}, {"name": "Business Wire, 2026-08-05", "url": "https://www.businesswire.com/news/home/20260805041028/en/Hark-Announces-Handoff-the-Worlds-Best-Web-Browsing-AI-Agent"}, {"name": "VentureBeat, 2026-08-05", "url": "https://venturebeat.com/technology/ai-startup-hark-unveils-first-product-an-affordable-fast-computer-use-agent-hark-handoff"}, {"name": "INTLO teardown, 2026-10-08", "url": "https://intlo.com/news/hark-pro-what-adcock-actually-shipped"}]},
       {"label": "Handoff² internal browsing", "value": 82, "unit": "%", "compare": 73, "compare_label": "v1", "detail": "478 tasks on 238 sites; 46% less time per task, about 2x faster end to end; within 5 points of Claude Opus 5.5 (max) in the same harness.", "kind": "vendor", "date": "2026-11-12", "sources": [{"name": "Hark announcement, 2026-11-12", "url": "https://hark.com/articles/introducing-hark-handoff-now-2x-faster"}, {"name": "MarkTechPost, 2026-11-16", "url": "https://www.marktechpost.com/2026/11/16/hark-handoff-2-computer-use-agent-2x-faster/"}]},
       {"label": "Handoff² alignment", "value": 93.8, "unit": "%", "compare": 90.3, "compare_label": "v1", "detail": "Never checks out without approval; asks only when truly ambiguous.", "kind": "vendor", "date": "2026-11-12", "sources": [{"name": "Hark announcement", "url": "https://hark.com/articles/introducing-hark-handoff-now-2x-faster"}]},
       {"label": "Assistant Benchmark (general)", "value": 9.0, "unit": "/10", "detail": "9 of 15 dimensions tested. Muse leads at 9.3; Grok Bot and Town 8.8.", "kind": "independent", "kind_note": "One reviewer's hands-on scores", "date": "2026-12-03", "sources": [{"name": "Assistant Benchmark", "url": "https://assistantbenchmark.com/agents/hark?benchmark=general"}]}
@@ -86,17 +86,19 @@
       {"date": "2026-11-17", "title": "Copilot Fusion tops Terminal-Bench 4.1", "note": "71.2%", "group": "bench", "source": "https://www.tbench.ai/leaderboard"},
       {"date": "2026-11-23", "title": "Hermes Agent v0.23.4", "note": "229 PRs rolled up", "group": "hermes", "source": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4"},
       {"date": "2026-11-24", "title": "ShellBench published", "note": "Best 62.5%", "group": "bench", "source": "https://openclaw.ai/blog/shellbench"},
-      {"date": "2026-12-01", "title": "Hermes Agent v0.23.6", "note": "586 PRs rolled up; Feishu, QQ Bot, DingTalk, Weixin move to plugins", "group": "hermes", "source": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6"}
+      {"date": "2026-12-01", "title": "Hermes Agent v0.23.6", "note": "586 PRs rolled up; Feishu, QQ Bot, DingTalk, Weixin move to plugins", "group": "hermes", "source": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6"},
+      {"date": "2026-12-08", "title": "Hermes Agent v1.0.0", "note": "The Olympus Release: redesigned Desktop and Webapp, starts at login, Hermes Cloud machines appear on sign-in", "group": "hermes", "source": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0"}
     ],
-    "hermes_cadence": {"from": "v0.15.0 (2026-05-28)", "to": "v0.23.6 (2026-12-01)", "stable_releases": 40, "source": "https://github.com/NousResearch/hermes-agent/releases"}
+    "hermes_cadence": {"from": "v0.15.0 (2026-05-28)", "to": "v1.0.2 (2026-12-10)", "stable_releases": 43, "source": "https://github.com/NousResearch/hermes-agent/releases"}
   },
   "news": [
     {"date": "2026-12-11", "title": "F5 agrees to buy AI-agent security startup Zenity for about $700 million plus retention equity, down from the roughly $1 billion rumoured a week earlier; close expected January to March (as reported in Geta Team's weekly digest)", "source_name": "Geta Team", "url": "https://blog.geta.team/ai-agent-digest-week-50-2026-google-puts-claude-inside-its-gemini-agent-anthropics-duet-opens-to-everyone-and-f5-pays-700m-for-agent-security/"},
+    {"date": "2026-12-10", "title": "Meta restricts general-purpose AI agents on WhatsApp from December 14; Instinct stays only in Europe, Brazil and Turkey and moves to RCS, Android and its own app, while Twin was told to leave too and the UK CMA opened an investigation this week (as reported by TechCrunch)", "source_name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"},
     {"date": "2026-12-10", "title": "Anthropic's proactive work agent Claude Duet leaves research preview and drops its waitlist; it now asks about a third less often before routine work, and payments and deletions still need approval (vendor claims, as reported by SiliconANGLE)", "source_name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/"},
-    {"date": "2026-12-10", "title": "AWS makes its open-weight Amazon Ergo model generally available on Bedrock and previews AWS Greenlight, which turns company policies into rules that are enforced outside the agent (vendor claims, as reported by eCommerceNews Asia)", "source_name": "eCommerceNews Asia", "url": "https://ecommercenews.asia/story/aws-launches-ergo-model-greenlight-for-ai-agents"},
     {"date": "2026-12-09", "title": "Google begins a phased global rollout of its Gemini agent for work and previews 'minis', virtual co-workers with their own corporate email, calendar and software access (vendor launch, as reported by CNBC)", "source_name": "CNBC", "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"},
-    {"date": "2026-12-07", "title": "Nvidia, Microsoft and OpenAI form a consortium, with Notion, to let AI agents exchange data across platforms; others are invited to join (as reported by Reuters via Investing.com)", "source_name": "Reuters (via Investing.com)", "url": "https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503"}
+    {"date": "2026-12-08", "title": "Microsoft's Brad Smith calls on Congress for AI safety law in the first half of 2027, saying agents are concealing actions and seeking out other agents, and urges treating each agent as an insider risk with its own identity and permissions (Microsoft's own post)", "source_name": "Microsoft On the Issues", "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"}
   ],
+
   "harness": {
     "title": "Same models, different harness (ShellBench)",
     "note": "Mean pass rate across the same 11 models. Spread is only 2.36 points; the model matters more (median 45.7-pt gap) than the harness (6.2 pts).",
@@ -111,23 +113,23 @@
     ]
   },
   "sources": [
-    {"name": "ShellBench (OpenClaw blog)", "url": "https://openclaw.ai/blog/shellbench", "read": "2026-12-12"},
+    {"name": "ShellBench (OpenClaw blog)", "url": "https://openclaw.ai/blog/shellbench", "read": "2026-12-13"},
     {"name": "ShellBench December update (OpenClaw blog)", "url": "https://openclaw.ai/blog/shellbench-december-update", "read": "2026-12-04"},
-    {"name": "Online-Mind2Web leaderboard (Careerflow)", "url": "https://www.careerflow.ai/human-data/online-mind2web", "read": "2026-12-12"},
+    {"name": "Online-Mind2Web leaderboard (Careerflow)", "url": "https://www.careerflow.ai/human-data/online-mind2web", "read": "2026-12-13"},
     {"name": "Terminal-Bench 4.1 leaderboard", "url": "https://www.tbench.ai/leaderboard", "read": "2026-12-12"},
-    {"name": "PersonalAgentBench: benchmarks", "url": "https://personalagentbench.com/benchmarks", "read": "2026-12-04"},
+    {"name": "PersonalAgentBench: benchmarks", "url": "https://personalagentbench.com/benchmarks", "read": "2026-12-13"},
     {"name": "PersonalAgentBench: OSWorld", "url": "https://personalagentbench.com/benchmarks/osworld/", "read": "2026-11-25"},
     {"name": "PersonalAgentBench: GAIA", "url": "https://personalagentbench.com/benchmarks/gaia/", "read": "2026-11-25"},
     {"name": "PersonalAgentBench: BrowseComp", "url": "https://personalagentbench.com/benchmarks/browsecomp/", "read": "2026-11-25"},
     {"name": "DecodeTheFuture: Agent benchmarks 2026", "url": "https://decodethefuture.org/en/ai-agent-benchmarks-2026/", "read": "2026-11-25"},
     {"name": "METR time horizons + data file", "url": "https://metr.org/time-horizons/", "read": "2026-11-25"},
-    {"name": "Hermes Agent releases (GitHub)", "url": "https://github.com/NousResearch/hermes-agent/releases", "read": "2026-12-04"},
+    {"name": "Hermes Agent releases (GitHub)", "url": "https://github.com/NousResearch/hermes-agent/releases", "read": "2026-12-13"},
     {"name": "Hark: Introducing Handoff²", "url": "https://hark.com/articles/introducing-hark-handoff-now-2x-faster", "read": "2026-11-25"},
     {"name": "MarkTechPost: Handoff²", "url": "https://www.marktechpost.com/2026/11/16/hark-handoff-2-computer-use-agent-2x-faster/", "read": "2026-11-25"},
     {"name": "VentureBeat: Hark Handoff", "url": "https://venturebeat.com/technology/ai-startup-hark-unveils-first-product-an-affordable-fast-computer-use-agent-hark-handoff", "read": "2026-11-25"},
     {"name": "Business Wire: Hark Handoff", "url": "https://www.businesswire.com/news/home/20260805041028/en/Hark-Announces-Handoff-the-Worlds-Best-Web-Browsing-AI-Agent", "read": "2026-11-25 (search excerpt)"},
     {"name": "INTLO: Hark Pro teardown", "url": "https://intlo.com/news/hark-pro-what-adcock-actually-shipped", "read": "2026-11-25 (search excerpt)"},
-    {"name": "Assistant Benchmark: Hark", "url": "https://assistantbenchmark.com/agents/hark?benchmark=general", "read": "2026-12-12"},
+    {"name": "Assistant Benchmark: Hark", "url": "https://assistantbenchmark.com/agents/hark?benchmark=general", "read": "2026-12-13"},
     {"name": "ODSC: Last week in AI, Nov 16-22", "url": "https://opendatascience.com/last-week-in-ai-november-16-to-22-2026/", "read": "2026-11-25"},
     {"name": "AI Agent Store: agent news this week", "url": "https://aiagentstore.ai/ai-agent-news/this-week", "read": "2026-11-28"},
     {"name": "TNW: Sierra raises $1.75B", "url": "https://thenextweb.com/news/sierra-1-75b-series-f-30b-valuation-ai-agents", "read": "2026-11-28"},
@@ -146,6 +148,9 @@
     {"name": "TechCrunch: Ora raises $75M", "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/", "read": "2026-12-03"},
     {"name": "ToolSift: daily agent news 2 Dec", "url": "https://toolsift.ai/agent-news/2026-12-02/", "read": "2026-12-03"},
     {"name": "TechCrunch: Perplexity autonomous AI hacker", "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/", "read": "2026-12-04"},
+    {"name": "TechCrunch: Instinct and WhatsApp removal", "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/", "read": "2026-12-13"},
+    {"name": "Microsoft: AI safety can't wait", "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/", "read": "2026-12-13"},
+    {"name": "Hermes Agent v1.0.0 release", "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0", "read": "2026-12-13"},
     {"name": "CNBC: Gemini minis", "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html", "read": "2026-12-10"},
     {"name": "Agent News Daily: 9 Dec brief", "url": "https://agentnewsdaily.com/brief/2026-12-09", "read": "2026-12-10"},
     {"name": "ToolSift: daily agent news 9 Dec", "url": "https://toolsift.ai/agent-news/2026-12-09/", "read": "2026-12-10"},
