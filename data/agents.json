@@ -34,7 +34,7 @@
   "hark": {
     "headline": "Top of the live-web board; newest version not yet independently scored.",
     "items": [
-      {"label": "Online-Mind2Web (human eval)", "value": 97.67, "unit": "%", "detail": "Handoff v1 is #1. Yutori Navigator n1.5 is #2 at 97.3%.", "kind": "independent", "date": "2026-12-16", "sources": [{"name": "Leaderboard (Careerflow / OSU)", "url": "https://www.careerflow.ai/human-data/online-mind2web"}, {"name": "Business Wire, 2026-08-05", "url": "https://www.businesswire.com/news/home/20260805041028/en/Hark-Announces-Handoff-the-Worlds-Best-Web-Browsing-AI-Agent"}, {"name": "VentureBeat, 2026-08-05", "url": "https://venturebeat.com/technology/ai-startup-hark-unveils-first-product-an-affordable-fast-computer-use-agent-hark-handoff"}, {"name": "INTLO teardown, 2026-10-08", "url": "https://intlo.com/news/hark-pro-what-adcock-actually-shipped"}]},
+      {"label": "Online-Mind2Web (human eval)", "value": 97.67, "unit": "%", "detail": "Handoff v1 is #1. Yutori Navigator n1.5 is #2 at 97.3%.", "kind": "independent", "date": "2026-12-18", "sources": [{"name": "Leaderboard (Careerflow / OSU)", "url": "https://www.careerflow.ai/human-data/online-mind2web"}, {"name": "Business Wire, 2026-08-05", "url": "https://www.businesswire.com/news/home/20260805041028/en/Hark-Announces-Handoff-the-Worlds-Best-Web-Browsing-AI-Agent"}, {"name": "VentureBeat, 2026-08-05", "url": "https://venturebeat.com/technology/ai-startup-hark-unveils-first-product-an-affordable-fast-computer-use-agent-hark-handoff"}, {"name": "INTLO teardown, 2026-10-08", "url": "https://intlo.com/news/hark-pro-what-adcock-actually-shipped"}]},
       {"label": "Handoff² internal browsing", "value": 82, "unit": "%", "compare": 73, "compare_label": "v1", "detail": "478 tasks on 238 sites; 46% less time per task, about 2x faster end to end; within 5 points of Claude Opus 5.5 (max) in the same harness.", "kind": "vendor", "date": "2026-11-12", "sources": [{"name": "Hark announcement, 2026-11-12", "url": "https://hark.com/articles/introducing-hark-handoff-now-2x-faster"}, {"name": "MarkTechPost, 2026-11-16", "url": "https://www.marktechpost.com/2026/11/16/hark-handoff-2-computer-use-agent-2x-faster/"}]},
       {"label": "Handoff² alignment", "value": 93.8, "unit": "%", "compare": 90.3, "compare_label": "v1", "detail": "Never checks out without approval; asks only when truly ambiguous.", "kind": "vendor", "date": "2026-11-12", "sources": [{"name": "Hark announcement", "url": "https://hark.com/articles/introducing-hark-handoff-now-2x-faster"}]},
       {"label": "Assistant Benchmark (general)", "value": 9.0, "unit": "/10", "detail": "9 of 15 dimensions tested. Muse leads at 9.3; Grok Bot and Town 8.8.", "kind": "independent", "kind_note": "One reviewer's hands-on scores", "date": "2026-12-03", "sources": [{"name": "Assistant Benchmark", "url": "https://assistantbenchmark.com/agents/hark?benchmark=general"}]}
@@ -116,7 +116,7 @@
   "sources": [
     {"name": "ShellBench (OpenClaw blog)", "url": "https://openclaw.ai/blog/shellbench", "read": "2026-12-18"},
     {"name": "ShellBench December update (OpenClaw blog)", "url": "https://openclaw.ai/blog/shellbench-december-update", "read": "2026-12-04"},
-    {"name": "Online-Mind2Web leaderboard (Careerflow)", "url": "https://www.careerflow.ai/human-data/online-mind2web", "read": "2026-12-16"},
+    {"name": "Online-Mind2Web leaderboard (Careerflow)", "url": "https://www.careerflow.ai/human-data/online-mind2web", "read": "2026-12-18"},
     {"name": "Terminal-Bench 4.1 leaderboard", "url": "https://www.tbench.ai/leaderboard", "read": "2026-12-12"},
     {"name": "PersonalAgentBench: benchmarks", "url": "https://personalagentbench.com/benchmarks", "read": "2026-12-13"},
     {"name": "PersonalAgentBench: OSWorld", "url": "https://personalagentbench.com/benchmarks/osworld/", "read": "2026-11-25"},
@@ -130,7 +130,7 @@
     {"name": "VentureBeat: Hark Handoff", "url": "https://venturebeat.com/technology/ai-startup-hark-unveils-first-product-an-affordable-fast-computer-use-agent-hark-handoff", "read": "2026-11-25"},
     {"name": "Business Wire: Hark Handoff", "url": "https://www.businesswire.com/news/home/20260805041028/en/Hark-Announces-Handoff-the-Worlds-Best-Web-Browsing-AI-Agent", "read": "2026-11-25 (search excerpt)"},
     {"name": "INTLO: Hark Pro teardown", "url": "https://intlo.com/news/hark-pro-what-adcock-actually-shipped", "read": "2026-11-25 (search excerpt)"},
-    {"name": "Assistant Benchmark: Hark", "url": "https://assistantbenchmark.com/agents/hark?benchmark=general", "read": "2026-12-16"},
+    {"name": "Assistant Benchmark: Hark", "url": "https://assistantbenchmark.com/agents/hark?benchmark=general", "read": "2026-12-18"},
     {"name": "ODSC: Last week in AI, Nov 16-22", "url": "https://opendatascience.com/last-week-in-ai-november-16-to-22-2026/", "read": "2026-11-25"},
     {"name": "AI Agent Store: agent news this week", "url": "https://aiagentstore.ai/ai-agent-news/this-week", "read": "2026-11-28"},
     {"name": "TNW: Sierra raises $1.75B", "url": "https://thenextweb.com/news/sierra-1-75b-series-f-30b-valuation-ai-agents", "read": "2026-11-28"},
@@ -154,7 +154,7 @@
     {"name": "Hermes Agent v1.0.0 release", "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0", "read": "2026-12-13"},
     {"name": "CNBC: Gemini agent redesign", "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html", "read": "2026-12-15"},
     {"name": "ToolSift: daily agent news 15 Dec", "url": "https://toolsift.ai/agent-news/2026-12-15/", "read": "2026-12-16"},
-    {"name": "AgentLed: This Week in AI Agents (14 Dec)", "url": "https://agentled.com/news/ai-agent-news-december-14-2026", "read": "2026-12-16"},
+    {"name": "AgentLed: This Week in AI Agents (14 Dec)", "url": "https://agentled.com/news/ai-agent-news-december-14-2026", "read": "2026-12-18"},
     {"name": "ToolSift: daily agent news 14 Dec", "url": "https://toolsift.ai/agent-news/2026-12-14/", "read": "2026-12-15"},
     {"name": "CNBC: Gemini minis", "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html", "read": "2026-12-10"},
     {"name": "Agent News Daily: 13 Dec brief", "url": "https://agentnewsdaily.com/brief/2026-12-13", "read": "2026-12-15"},
